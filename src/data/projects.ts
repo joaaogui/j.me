@@ -10,6 +10,14 @@ export interface ProjectEntry {
 
 export const projects: ProjectEntry[] = [
   {
+    title: "Kingshot Account",
+    description:
+      "Personal Kingshot account dashboard with current kingdom and player stats.",
+    url: "https://kingshot.joaog.site",
+    host: "kingshot.joaog.site",
+    kind: "Personal demo",
+  },
+  {
     title: "Clash Deck Advisor",
     description:
       "Personal Clash Royale report for one account. Collection-aware swaps that keep the deck's archetype.",
