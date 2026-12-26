@@ -13,19 +13,19 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://joaog.space"),
+  metadataBase: new URL("https://joaog.site"),
   title: "João Guilherme | Software Engineer",
   description:
-    "Senior software engineer at Nubank. Personal tools for Clash Royale, Brawl Stars, music, and TV live on joaog.space.",
+    "Senior software engineer at Nubank. Personal tools for Clash Royale, Brawl Stars, music, and TV live on joaog.site.",
   keywords: ["Software Engineer", "Nubank", "Next.js", "TypeScript", "João Guilherme"],
-  authors: [{ name: "João Guilherme", url: "https://joaog.space" }],
+  authors: [{ name: "João Guilherme", url: "https://joaog.site" }],
   alternates: { canonical: "/" },
   openGraph: {
     title: "João Guilherme | Software Engineer",
     description:
       "Personal tools for games, music, and TV, plus the work behind them.",
-    url: "https://joaog.space",
-    siteName: "joaog.space",
+    url: "https://joaog.site",
+    siteName: "joaog.site",
     type: "website",
   },
   twitter: {
